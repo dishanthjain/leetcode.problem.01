@@ -1,0 +1,17 @@
+Code:
+
+class Solution:
+    def twoSum(self, nums: List[int], target: int) -> List[int]:
+        d = {}
+        for i in range(len(nums)):
+            left = target - nums[i]
+            if left in d:
+                # Return the earlier seen index first, then current index
+                return [d[left], i] 
+            else:
+                d[nums[i]] = i
+
+Explaination:
+
+This code uses a **dictionary to store numbers and their indices** while going through the array.
+For each number, it checks if the required number (`target - current number`) is already in the dictionary. If yes, it returns both indices.
