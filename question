@@ -1,0 +1,39 @@
+## LeetCode #1 — Two Sum
+
+**Difficulty:** Easy
+**Language:** C++
+
+### Problem
+
+Given an array of integers `nums` and an integer `target`, find the **indices of two different elements** in the array whose values add up to `target`.
+
+You can assume that:
+
+* There is **exactly one valid solution**.
+* You cannot use the same element twice.
+* The answer can be returned in any order.
+
+### Example
+
+**Input:**
+
+```text
+nums = [2, 7, 11, 15]
+target = 9
+```
+
+**Output:**
+
+```text
+[0, 1]
+```
+
+**Explanation:**
+`nums[0] + nums[1] = 2 + 7 = 9`, so the answer is `[0, 1]`.
+
+### Constraints
+
+* `2 <= nums.length <= 10⁴`
+* `-10⁹ <= nums[i] <= 10⁹`
+* `-10⁹ <= target <= 10⁹`
+* Exactly one valid answer exists.
